@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OSS67</title>
+
+<style>
+:root {
+    --primary: #002a45;
+    --accent: #003f66;
+    --light: #ebf4ff;
+    --gray: #f5f5f5;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: var(--gray);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 8%;
+}
+
+/* NAVBAR */
+nav {
+    background: var(--primary);
+    color: var(--light);
+    padding: 15px 0;
+}
+
+.nav-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logoos img {
+    height: 60px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--light);
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    color: white;
+    padding: 80px 0;
+}
+
+.hero-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 280px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    margin-bottom: 25px;
+}
+
+.stats {
+    display: flex;
+    gap: 40px;
+}
+
+.stats div {
+    font-size: 18px;
+}
+
+.stats strong {
+    font-size: 26px;
+}
+
+/* SECTION */
+section {
+    padding: 70px 0;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 260px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* STEPS */
+.steps {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.steps-list {
+    flex: 1;
+    min-width: 280px;
+}
+
+.steps-list li {
+    margin-bottom: 15px;
+    list-style: none;
+}
+
+.steps-image {
+    flex: 1;
+    min-width: 280px;
+    text-align: center;
+}
+
+.steps-image img {
+    width: 250px;
+    border-radius: 50%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* PROGRAM SECTION */
+.program {
+    background: var(--primary);
+    color: white;
+}
+
+.program .card {
+    background: #0b3a5a;
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px 0;
+    background: #001b2d;
+    color: white;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px) {
+
+    .hero-wrapper,
+    .steps {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .stats {
+        justify-content: center;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="container nav-wrapper">
+        <div class="logoos">
+            <img src="LOGO OSS67.png" alt="Logo OSS67">
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="ossabout.html">About</a></li>
+            <li><a href="osssaran.html">Kritik & Saran</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="container hero-wrapper">
+        <div class="hero-text">
+            <h1>OSSBHAKTA</h1>
+            <p>
+                OSSBHAKTA merupakan Organisasi Siswa Intra Sekolah 
+                SMK Kesehatan Bhakti Wiyata dan SMK TI Pelita Nusantara 
+                yang aktif, disiplin, serta adaptif terhadap perkembangan teknologi.
+            </p>
+
+            <div class="stats">
+                <div><strong>7</strong><br>Sekbid</div>
+                <div><strong>30</strong><br>Anggota</div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://via.placeholder.com/250" alt="OSS Activity">
+        </div>
+    </div>
+</div>
+
+<!-- VISI MISI -->
+<section>
+    <div class="container">
+        <h2>Visi & Misi</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Visi</h3>
+                <p>Mewujudkan OSIS sebagai organisasi yang aktif, disiplin, dan adaptif terhadap perkembangan teknologi.</p>
+            </div>
+            <div class="card">
+                <h3>Misi 1</h3>
+                <p>Menggunakan teknologi yang relevan di era digital.</p>
+            </div>
+            <div class="card">
+                <h3>Misi 2</h3>
+                <p>Menciptakan budaya disiplin dimulai dari pengurus OSIS itu sendiri.</p>
+            </div>
+            <div class="card">
+                <h3>Misi 3</h3>
+                <p>Membangun solidaritas dan kerja sama antara pengurus dan warga sekolah.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ALUR KEGIATAN -->
+<section>
+    <div class="container">
+        <h2>Alur Kegiatan OSIS</h2>
+        <div class="steps">
+            <ul class="steps-list">
+                <li>✔ Perencanaan Program Kerja</li>
+                <li>✔ Pelaksanaan & Koordinasi</li>
+                <li>✔ Evaluasi dan Pengembangan</li>
+            </ul>
+
+            <div class="steps-image">
+                <img src="https://via.placeholder.com/250" alt="osis">
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<footer>
+    OSS67 © 2026/2027
+</footer>
+
+</body>
+</html>
